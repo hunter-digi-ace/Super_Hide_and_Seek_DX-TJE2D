@@ -257,7 +257,7 @@ void Game::enableAudio()
 	audio_spec.channels = 1;
 	audio_spec.samples = 1024;
 	audio_spec.callback = AudioCallback; /* you wrote this function elsewhere. */
-	if (SDL_OpenAudio(&audio_spec, &audio_spec) < 0) {
+	if (SDL_OpenAudio(&audio_spec, NULL) < 0) {
 		fprintf(stderr, "Couldn't open audio: %s\n", SDL_GetError());
 		exit(-1);
 	}

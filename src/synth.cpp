@@ -47,7 +47,7 @@ void Synth::generateAudio( float* buffer, int len, SDL_AudioSpec& spec )
 	updateSamplesBuffer(spec);
 
 	//mix
-	for (int i = 0; i < samples_to_generate; ++i)
+	for (int i = 0; i < AUDIO_BUFFER_LENGTH; ++i)
 	{
 		float s = 0.0f;
 		
